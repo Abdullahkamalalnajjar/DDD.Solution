@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="DDD.Application/DDD.Application.csproj" />
+    <Project Path="DDD.Domain/DDD.Domain.csproj" />
+    <Project Path="DDD.Infrastructure/DDD.Infrastructure.csproj" />
+    <Project Path="DDD/DDD.Api.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>
